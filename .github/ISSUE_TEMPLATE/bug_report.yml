@@ -1,0 +1,26 @@
+name: Bug report
+description: Report a reproducible CodexScope defect
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Remove prompts, responses, source code, commands, credentials, paths, and tool payloads before submitting.
+  - type: input
+    id: version
+    attributes:
+      label: CodexScope version
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+    validations:
+      required: true

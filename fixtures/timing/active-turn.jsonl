@@ -1,0 +1,2 @@
+{"type":"turn_started","session_id":"replay-session","turn_id":"active-turn","timestamp":"2026-07-16T12:00:00Z"}
+{"type":"command_started","session_id":"replay-session","item_id":"command-1","item_type":"command","timestamp":"2026-07-16T12:00:00Z"}

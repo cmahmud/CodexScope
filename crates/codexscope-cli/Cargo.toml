@@ -1,0 +1,23 @@
+[package]
+name = "codexscope-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+chrono.workspace = true
+clap.workspace = true
+codexscope-core = { path = "../codexscope-core" }
+codexscope-codex = { path = "../codexscope-codex" }
+codexscope-storage = { path = "../codexscope-storage" }
+directories.workspace = true
+notify.workspace = true
+reqwest.workspace = true
+serde_json.workspace = true
+serde.workspace = true
+tokio.workspace = true
+thiserror.workspace = true
+ratatui.workspace = true
+crossterm.workspace = true
+windows-sys.workspace = true

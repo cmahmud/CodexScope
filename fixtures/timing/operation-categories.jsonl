@@ -1,0 +1,14 @@
+{"type":"turn_started","session_id":"replay-session","turn_id":"turn-categories","timestamp":"2026-07-16T13:00:00Z"}
+{"type":"command_started","session_id":"replay-session","item_id":"command-1","item_type":"command","timestamp":"2026-07-16T13:00:01Z"}
+{"type":"command_completed","session_id":"replay-session","item_id":"command-1","item_type":"command","duration_ms":1000,"timestamp":"2026-07-16T13:00:02Z"}
+{"type":"tool_started","session_id":"replay-session","item_id":"tool-1","item_type":"tool","timestamp":"2026-07-16T13:00:02Z"}
+{"type":"tool_completed","session_id":"replay-session","item_id":"tool-1","item_type":"tool","duration_ms":1000,"timestamp":"2026-07-16T13:00:03Z"}
+{"type":"mcp_started","session_id":"replay-session","item_id":"mcp-1","item_type":"mcp","timestamp":"2026-07-16T13:00:03Z"}
+{"type":"mcp_completed","session_id":"replay-session","item_id":"mcp-1","item_type":"mcp","duration_ms":1000,"timestamp":"2026-07-16T13:00:04Z"}
+{"type":"web_search_started","session_id":"replay-session","item_id":"search-1","item_type":"web_search","timestamp":"2026-07-16T13:00:04Z"}
+{"type":"web_search_completed","session_id":"replay-session","item_id":"search-1","item_type":"web_search","duration_ms":1000,"timestamp":"2026-07-16T13:00:05Z"}
+{"type":"approval_requested","session_id":"replay-session","item_id":"approval-1","item_type":"approval","timestamp":"2026-07-16T13:00:05Z"}
+{"type":"approval_resolved","session_id":"replay-session","item_id":"approval-1","item_type":"approval","duration_ms":1000,"timestamp":"2026-07-16T13:00:06Z"}
+{"type":"user_input_requested","session_id":"replay-session","item_id":"user-wait-1","item_type":"user_wait","timestamp":"2026-07-16T13:00:06Z"}
+{"type":"user_input_completed","session_id":"replay-session","item_id":"user-wait-1","item_type":"user_wait","duration_ms":1000,"timestamp":"2026-07-16T13:00:07Z"}
+{"type":"turn_completed","session_id":"replay-session","turn_id":"turn-categories","duration_ms":8000,"timestamp":"2026-07-16T13:00:08Z"}
